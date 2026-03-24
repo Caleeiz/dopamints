@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dopamints+ Landing</title>
+    <meta
+      name="description"
+      content="Dopamints+ flavor landing page with featured products and links to the full shop experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="landing.css" />
+  </head>
+  <body>
+    <main class="home-shell">
+      <header class="top-nav">
+        <div class="brand-pill">nutriwave</div>
+        <div class="nav-links" aria-label="primary">
+          <button type="button" class="nav-link">Catalog</button>
+          <button type="button" class="nav-link">Events</button>
+          <button type="button" class="nav-link">Dealers</button>
+          <button type="button" class="nav-link">Recipes</button>
+          <button type="button" class="nav-link">About</button>
+        </div>
+        <div class="socials" aria-label="social links">
+          <span class="social">ig</span>
+          <span class="social">fb</span>
+        </div>
+      </header>
+      <section class="hero-grid" aria-label="Hero">
+        <div class="hero-left">
+          <div class="hero-top-strip" aria-hidden="true"></div>
+          <h1 class="hero-title">Flavor Wave In Every Pack</h1>
+          <div class="hero-promo">
+            <div class="promo-card promo-green">
+              <span class="promo-arrow">↗</span>
+              <p class="promo-label">Our Mints</p>
+            </div>
+            <div class="promo-stack">
+              <div class="promo-card promo-pink">
+                <span class="promo-arrow">↗</span>
+                <p class="promo-label">About</p>
+              </div>
+              <div class="promo-card promo-orange">
+                <span class="promo-arrow">↗</span>
+                <p class="promo-label">Delivery</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img
+            src="../assets/product_dopamints.png"
+            alt="DOPAMINT product photo"
+          />
+        </div>
+      </section>
+      <section class="products" aria-label="Flavor cards">
+        <div class="products-head">
+          <h2>Catch The Flavor Wave</h2>
+        </div>
+        <div class="product-grid">
+          <a
+            class="flavor-card"
+            href="../product.html?flavor=original"
+            data-flavor="original"
+            data-title="DOPAMINT Original Fresh"
+            data-stock="102 available"
+            data-description="A cool refreshing mint that will increase your mental drive, reduce brain fog and optimize brain health. Contains precursors and cofactors for the best possible dopamine metabolism."
+            data-price="From 450P"
+          >
+            <div class="product-visual">
+              <img
+                src="../assets/product_dopamints.png"
+                alt="Original flavor"
+              />
+            </div>
+            <h3>Original</h3>
+            <p>
+              A cool refreshing mint that will increase your mental drive,
+              reduce brain fog and optimize brain health.
+            </p>
+            <div class="price-row"><span>From 450P</span><span>↗</span></div>
+          </a>
+          <a
+            class="flavor-card"
+            href="../product.html?flavor=banana"
+            data-flavor="banana"
+            data-title="DOPAMINT Banana Someday"
+            data-stock="41 available"
+            data-description="The minty banana flavored goodness, keeping the fresh breath wanting more. 
+            Contains precursors and cofactors for the best possible dopamine metabolism."
+            data-price="From 390P"
+          >
+            <div class="product-visual">
+              <img src="../assets/banana_mints.png" alt="Banana flavor" />
+            </div>
+            <h3>Banana</h3>
+            <p>
+              The minty banana flavored goodness, keeping the fresh breath
+              wanting more.
+            </p>
+            <div class="price-row"><span>From 390P</span><span>↗</span></div>
+          </a>
+          <a
+            class="flavor-card"
+            href="../product.html?flavor=berry"
+            data-flavor="berry"
+            data-title="DOPAMINT Berry Focused"
+            data-stock="54 available"
+            data-description="A minty goodness that will give an optimization of brain health, letting you be berry focus. 
+            Contains precursors and cofactors for the best possible dopamine metabolism."
+            data-price="From 420P"
+          >
+            <div class="product-visual">
+              <img src="../assets/berry_mints.png" alt="Berry flavor" />
+            </div>
+            <h3>Berry</h3>
+            <p>
+              A minty goodness that will give an optimization of brain health,
+              letting you be berry focus.
+            </p>
+            <div class="price-row"><span>From 420P</span><span>↗</span></div>
+          </a>
+          <a
+            class="flavor-card"
+            href="../product.html?flavor=strawberry"
+            data-flavor="strawberry"
+            data-title="DOPAMINT Strawberry Bliss"
+            data-stock="65 available"
+            data-description="A sweet hint of strawberry in your mint that will keep you fresh and give that brain boost. 
+            Contains precursors and cofactors for the best possible dopamine metabolism."
+            data-price="From 550P"
+          >
+            <div class="product-visual">
+              <img
+                src="../assets/strawberry fresh_mints.png"
+                alt="Strawberry flavor"
+              />
+            </div>
+            <h3>Strawberry</h3>
+            <p>
+              A sweet hint of strawberry in your mint that will keep you fresh
+              and give that brain boost.
+            </p>
+            <div class="price-row"><span>From 550P</span><span>↗</span></div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <section
+      class="product-modal"
+      id="product-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="product-modal-backdrop" id="modal-backdrop"></div>
+      <article class="product-modal-panel" role="document">
+        <button
+          type="button"
+          class="modal-close"
+          id="modal-close"
+          aria-label="Close product info"
+        >
+          ×
+        </button>
+
+        <section class="modal-layout" aria-label="Product details popup">
+          <section>
+            <h3 id="modal-title">DOPAMINT Original Fresh</h3>
+            <p class="modal-reviews">
+              reviews:
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </p>
+            <p class="modal-stock">
+              In stock:
+              <span id="modal-stock">102 available</span>
+            </p>
+            <p class="modal-description" id="modal-description">
+              A cool refreshing mint that will increase your mental drive,
+              reduce brain fog and optimize brain health. Contains precursors
+              and cofactors for the best possible dopamine metabolism.
+            </p>
+
+            <div class="modal-actions">
+              <button class="modal-order-btn" type="button" id="modal-order">
+                Order Now
+              </button>
+              <p class="modal-price" id="modal-price">From 450P</p>
+            </div>
+          </section>
+
+          <section class="modal-media" aria-label="Product image area">
+            <img
+              class="modal-image"
+              id="modal-image"
+              src="../assets/strawberry fresh_mints.png"
+              alt="DOPAMINT Original Fresh"
+            />
+            <p class="modal-dots" aria-hidden="true">•••</p>
+          </section>
+        </section>
+      </article>
+    </section>
+
+    <section
+      class="order-toast"
+      id="order-toast"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    >
+      Processing order complete
+    </section>
+
+    <section class="order-loading" id="order-loading" aria-live="polite" hidden>
+      <div
+        class="order-loading-panel"
+        role="status"
+        aria-label="Processing order"
+      >
+        <span class="order-loading-spinner" aria-hidden="true"></span>
+        <p>Processing your order...</p>
+      </div>
+    </section>
+
+    <script src="landing.js"></script>
+  </body>
+</html>

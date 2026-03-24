@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOPAMINT Product Info</title>
+    <meta
+      name="description"
+      content="DOPAMINT product details page with flavor-specific information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f4f5f7;
+        --ink: #1a1d22;
+        --muted: #666d78;
+        --line: #e5e8ed;
+        --pink: #f283bb;
+        --pink-deep: #ea5aa7;
+        --orange: #f4b137;
+        --card-bg: #ffffff;
+        --cta: #5a82b8;
+        --cta-hover: #4a73ac;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        font-family: Outfit, "Segoe UI", sans-serif;
+        background: linear-gradient(180deg, #f8f9fb, #edf1f7 58%, #e8edf4);
+        color: var(--ink);
+        display: grid;
+        place-items: center;
+        padding: 1.2rem;
+      }
+
+      .page {
+        width: min(1200px, 100%);
+      }
+
+      .product-container {
+        background: var(--card-bg);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        padding: clamp(1.1rem, 1rem + 1vw, 2.2rem);
+        box-shadow:
+          0 22px 44px rgba(42, 53, 71, 0.12),
+          inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(1.2rem, 1rem + 1.5vw, 2.6rem);
+        align-items: start;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.8rem);
+        line-height: 1.1;
+      }
+
+      .reviews {
+        margin-top: 0.7rem;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .stars {
+        color: #f4bb3f;
+        margin-left: 0.4rem;
+        letter-spacing: 0.08em;
+      }
+
+      .stock {
+        margin-top: 1.2rem;
+        font-size: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
+        font-weight: 600;
+      }
+
+      .description {
+        margin-top: 1.3rem;
+        font-size: clamp(1rem, 0.95rem + 0.5vw, 1.28rem);
+        line-height: 1.38;
+        max-width: 520px;
+      }
+
+      .actions {
+        margin-top: 2rem;
+      }
+
+      .order-btn {
+        border: 1px solid rgba(74, 115, 172, 0.12);
+        border-radius: 14px;
+        background: linear-gradient(145deg, #6c93c8, var(--cta));
+        color: #f5f8ff;
+        font-weight: 800;
+        font-size: clamp(1.4rem, 1.1rem + 1vw, 2.1rem);
+        padding: 0.9rem 1.45rem;
+        cursor: pointer;
+        text-transform: uppercase;
+        box-shadow: 0 12px 22px rgba(90, 130, 184, 0.26);
+      }
+
+      .order-btn:hover {
+        background: linear-gradient(145deg, #5d85bc, var(--cta-hover));
+      }
+
+      .go-back {
+        margin-top: 1.3rem;
+        display: inline-block;
+        color: var(--pink-deep);
+        text-decoration: none;
+        font-weight: 700;
+      }
+
+      .go-back:hover {
+        color: #d94895;
+      }
+
+      .media {
+        display: grid;
+        justify-items: center;
+        margin-top: 0.9rem;
+        background: linear-gradient(145deg, #f8fafd, #eef2f8 60%, #f8eef4);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        padding: 1.2rem;
+      }
+
+      .product-image {
+        width: min(100%, 520px);
+        filter: drop-shadow(0 18px 18px rgba(0, 0, 0, 0.16));
+      }
+
+      .dots {
+        margin-top: 1rem;
+        color: #25262a;
+        font-size: 2rem;
+        letter-spacing: 0.35rem;
+        line-height: 1;
+      }
+
+      @media (max-width: 900px) {
+        body {
+          display: block;
+          padding: 1rem;
+        }
+
+        .layout {
+          grid-template-columns: 1fr;
+          gap: 1.2rem;
+        }
+
+        .stock {
+          font-size: 1.55rem;
+        }
+
+        .description {
+          font-size: 1.05rem;
+        }
+
+        .order-btn {
+          font-size: 1.4rem;
+        }
+
+        .media {
+          margin-top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="product-container">
+        <section class="layout" aria-label="Product details">
+          <section>
+            <h1 id="title">DOPAMINT Original Fresh</h1>
+            <p class="reviews">
+              reviews:
+              <span class="stars" aria-hidden="true">★★★★★</span>
+            </p>
+            <p class="stock">
+              In stock:
+              <span id="stock-count">102 available</span>
+            </p>
+            <p class="description" id="description">
+              A cool refreshing mint that will increase your mental drive,
+              reduce brain fog and optimize brain health. Contains precursors
+              and cofactors for the best possible dopamine metabolism.
+            </p>
+
+            <div class="actions">
+              <button class="order-btn" type="button" id="order-now">
+                Order Now
+              </button>
+            </div>
+
+            <a class="go-back" href="frontend/index.html"
+              >← Back to landing page</a
+            >
+          </section>
+
+          <section class="media" aria-label="Product image area">
+            <img
+              class="product-image"
+              id="image"
+              src="assets/product_dopamints.png"
+              alt="DOPAMINT Original Fresh"
+            />
+            <p class="dots" aria-hidden="true">•••</p>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      const flavors = {
+        original: {
+          title: "DOPAMINT Original Fresh",
+          stock: "102 available",
+          description:
+            "A cool refreshing mint that will increase your mental drive, reduce brain fog and optimize brain health. Contains precursors and cofactors for the best possible dopamine metabolism.",
+          imageAlt: "DOPAMINT Original Fresh",
+        },
+        banana: {
+          title: "DOPAMINT Banana",
+          stock: "41 available",
+          description:
+            "Fruit-forward punch built for bright energy and clean finish, balanced with cool mint notes for smooth daily use.",
+          imageAlt: "DOPAMINT Banana",
+        },
+        berry: {
+          title: "DOPAMINT Berry",
+          stock: "54 available",
+          description:
+            "Plant-based composition with full flavor and lightweight feel, designed for consistent freshness and focused momentum.",
+          imageAlt: "DOPAMINT Berry",
+        },
+        strawberry: {
+          title: "DOPAMINT Strawberry",
+          stock: "65 available",
+          description:
+            "Gentle formula focused on freshness and easy everyday use, with sweet top notes and a cool mint finish.",
+          imageAlt: "DOPAMINT Strawberry",
+        },
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const flavorKey = (params.get("flavor") || "original").toLowerCase();
+      const selected = flavors[flavorKey] || flavors.original;
+
+      document.getElementById("title").textContent = selected.title;
+      document.getElementById("stock-count").textContent = selected.stock;
+      document.getElementById("description").textContent = selected.description;
+      document.getElementById("image").alt = selected.imageAlt;
+
+      document.getElementById("order-now").addEventListener("click", () => {
+        window.alert(`Added to cart: ${selected.title}`);
+      });
+    </script>
+  </body>
+</html>
