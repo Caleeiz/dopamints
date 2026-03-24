@@ -454,6 +454,14 @@ body.modal-open {
   letter-spacing: 0.08em;
 }
 
+.stars-filled {
+  color: #f4bb3f;
+}
+
+.stars-empty {
+  color: #c4bde1;
+}
+
 .modal-stock {
   margin-top: 1.1rem;
   font-size: clamp(1.4rem, 1.3rem + 0.9vw, 2rem);

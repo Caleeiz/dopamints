@@ -82,9 +82,17 @@
       }
 
       .stars {
-        color: #f4bb3f;
+        color: #d7dce5;
         margin-left: 0.4rem;
         letter-spacing: 0.08em;
+      }
+
+      .stars-filled {
+        color: #f4bb3f;
+      }
+
+      .stars-empty {
+        color: #d7dce5;
       }
 
       .stock {
@@ -193,7 +201,10 @@
             <h1 id="title">DOPAMINT Original Fresh</h1>
             <p class="reviews">
               reviews:
-              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span class="stars" aria-hidden="true"
+                ><span class="stars-filled">★★★★</span
+                ><span class="stars-empty">☆</span></span
+              >
             </p>
             <p class="stock">
               In stock:
